@@ -1,0 +1,10 @@
+.venv/
+.venv2/
+.pydeps/
+.virtualenv_appdata/
+.tmp/
+.pytest_cache/
+__pycache__/
+*.pyc
+*.pyo
+*.log

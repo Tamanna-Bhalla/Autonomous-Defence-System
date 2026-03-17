@@ -1,0 +1,5 @@
+model,accuracy,macro_f1,weighted_f1
+extra_trees,1.0,1.0,1.0
+gradient_boosting,1.0,1.0,1.0
+random_forest,0.999,0.9985054784641185,0.9989995047225143
+adaboost,0.856,0.6838235294117647,0.8030588235294117
